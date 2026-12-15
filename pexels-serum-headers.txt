@@ -1,0 +1,51 @@
+HTTP/1.1 302 Found
+Date: Sat, 12 Dec 2026 18:27:20 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Location: https://videos.pexels.com/video-files/8131891/8131891-uhd_2160_4096_25fps.mp4
+set-cookie: __cf_bm=1GzreuoLXIa35K8cRdc6WJTmYp5Urb9hAGzLSrYBApY-1797100039.787254-1.0.1.1-HXbpjDAAbW3uHd8beN0URKVfuVCmrxVup7krI55EVdR_v2fmJDDmFoP3zvW_QzDmI.YqbtVQDyORnkzTW1FxnpoPdkVglU0wYUbiDOnhZwsYdVkT4Lp0H_.NwLYhdCKU; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=pexels.com; Expires=Sat, 12 Dec 2026 18:57:20 GMT
+set-cookie: _cfuvid=ErHUA_6FMXaCzxGRymtAo.h1mTGYnoQZj_y42GhvsEc-1797100039.787254-1.0.1.1-FULiX8EU9uWtBPRG1ybu.7lpGrToTf.rFmQN5JbGCiA; HttpOnly; SameSite=None; Secure; Path=/; Domain=pexels.com
+CF-Ray: a68ec850a9baa688-HYD
+CF-Cache-Status: EXPIRED
+Cache-Control: public, max-age=3600
+Expires: Sat, 12 Dec 2026 19:27:20 GMT
+Server: cloudflare
+Vary: Origin
+Content-Security-Policy: base-uri 'none'; connect-src 'self' https://accounts.google.com https://analytics.google.com https://*.analytics.google.com https://api.canva.com https://api.pexels.com https://*.braze.com https://browser-intake-datadoghq.com https://cat.pexels.com https://content.pexels.com https://*.google-analytics.com https://*.hotjar.com https://*.hotjar.io wss://*.hotjar.com https://images.pexels.com https://*.ingest.sentry.io https://maps.googleapis.com https://*.onetrust.com https://pexels.s3.amazonaws.com https://static.pexels.com https://stats.g.doubleclick.net https://videos.pexels.com https://www.facebook.com https://www.google.com https://www.googletagmanager.com; font-src 'self' data: https://fonts.gstatic.com https://static.pexels.com https://use.fontawesome.com; form-action 'self' https://www.facebook.com; frame-ancestors 'self'; frame-src 'self' https://accounts.google.com https://challenges.cloudflare.com https://www.facebook.com https://www.youtube.com; img-src 'self' data: blob: https://connect.facebook.net https://content.pexels.com https://i.ytimg.com https://images.pexels.com https://maps.gstatic.com https://media.istockphoto.com https://*.onetrust.com https://static.pexels.com https://www.facebook.com https://www.googletagmanager.com https://www.gravatar.com; media-src 'self' blob: https://content.pexels.com https://static.pexels.com https://videos.pexels.com; object-src 'none'; style-src 'self' 'unsafe-inline' https://accounts.google.com https://fonts.googleapis.com https://static.pexels.com https://use.fontawesome.com https://www.gstatic.com; report-uri https://csp.canva.com/_cspreport?app=pexels&ro=false&policyHash=b35d0fd0
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+x-permitted-cross-domain-policies: none
+x-request-id: 2b88b14a-a43c-45b0-a4b0-3963e6856382
+x-runtime: 0.006199
+x-xss-protection: 0
+alt-svc: h3=":443"; ma=86400
+
+HTTP/1.1 200 OK
+Date: Sat, 12 Dec 2026 18:27:20 GMT
+Content-Type: video/mp4
+Content-Length: 17820562
+Connection: keep-alive
+x-amz-replication-status: COMPLETED
+last-modified: Tue, 26 Mar 2024 21:36:42 GMT
+etag: "41e16e9fe96051e072701a5b41549edf-4"
+x-amz-server-side-encryption: AES256
+x-amz-version-id: 3mpkG4VLhj5aGlaEvlZgPmTB_WozsmAp
+Accept-Ranges: bytes
+Server: cloudflare
+x-cache: Miss from cloudfront
+via: 1.1 32f32412600ac6ef6d3d418a75accb72.cloudfront.net (CloudFront)
+x-amz-cf-pop: AMS50-C1
+x-amz-cf-id: kVodH0w00-z_rOOi91Jb-YXIcEvXaato8sSWZhVrtNrAOkH4Ocnudg==
+Cache-Control: public, max-age=31536000
+vary: Origin
+expires: Sun, 12 Dec 2027 18:27:20 GMT
+cf-cache-status: HIT
+set-cookie: __cf_bm=eeTSYytjMFxgd0bxOEQyUjn8aKo6NU57cLmGerOMzg0-1797100040.1533835-1.0.1.1-pgR9DWV1M3tQfERNsPbTinKwAtKJcYi1yV.2yQ6HbyZzgDhFmexBwCgnk.AhWgpPlwywIDqYeMIPWJ73JZucknCQ44hYRlz6aLaJ8oJ82Avi3PXHh9LQsC0DOa1Zfe5b; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=pexels.com; Expires=Sat, 12 Dec 2026 18:57:20 GMT
+set-cookie: _cfuvid=iALqx0JdIVDGtuFB8Z1y_QYyD_gFyeK6Ddtwb_uo2q0-1797100040.1533835-1.0.1.1-5ReQ4OPG.5JHg4QocYIx9JzOLgjbklsO0_Iy3G5tz_k; HttpOnly; SameSite=None; Secure; Path=/; Domain=pexels.com
+Access-Control-Allow-Origin: *
+Content-Disposition: attachment
+CF-RAY: a68ec852fc7aa688-HYD
+alt-svc: h3=":443"; ma=86400
+

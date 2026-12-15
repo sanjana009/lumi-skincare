@@ -1,1 +1,5 @@
-Place properly licensed and previewed MP4 campaign footage here when available. No footage is included in this ZIP. The homepage currently uses static poster artwork.
+Local campaign footage used on the LUMI homepage:
+- serum-application.mp4 — human serum application, opening film scene.
+- serum-drop.mp4 — serum texture/drop footage, second film scene and texture feature.
+- cream-application.mp4 — human moisturizer application, third film scene.
+Each source is a local MP4 video element with a local poster fallback.

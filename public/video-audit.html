@@ -1,0 +1,10 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Local MP4 audit</title>
+<style>body{margin:0;padding:18px;background:#18221c;color:white;font:14px Arial;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}figure{margin:0;min-width:0}video{width:100%;height:74vh;object-fit:contain;background:#080a08}figcaption{padding:8px 0}.state{opacity:.7;font-size:11px}</style></head>
+<body>
+<figure><video id="v0" src="/media/video/serum-closeup-pexels.mp4" muted playsinline autoplay controls></video><figcaption>Pexels serum-on-face <span class="state"></span></figcaption></figure>
+<figure><video id="v1" src="/media/video/serum-dropper-pexels.mp4" muted playsinline autoplay controls></video><figcaption>Pexels serum-on-hand <span class="state"></span></figcaption></figure>
+<figure><video id="v2" src="/media/video/cream-closeup-pexels.mp4" muted playsinline autoplay controls></video><figcaption>Pexels cream-application <span class="state"></span></figcaption></figure>
+<figure><video id="v3" src="/media/video/serum-vessel-pexels.mp4" muted playsinline autoplay controls></video><figcaption>Pexels serum-vessel reveal <span class="state"></span></figcaption></figure>
+<script>for(const video of document.querySelectorAll('video')){const state=video.nextElementSibling.firstElementChild;video.addEventListener('loadedmetadata',()=>state.textContent=`${video.videoWidth}×${video.videoHeight} · ${video.duration.toFixed(1)}s`);video.addEventListener('error',()=>state.textContent=`error ${video.error?.code??''}`);video.play().catch(error=>state.textContent=error.message)}</script>
+</body></html>
